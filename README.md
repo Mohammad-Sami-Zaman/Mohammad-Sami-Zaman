@@ -13,9 +13,7 @@
 
 ---
 
-### 📬 Let’s Connect  
-- 🌐 [Portfolio/Website](#) *(add if you have one)*  
-- 💼 [LinkedIn](#)  
+### 📬 Let’s Connect    
 - 📧 Reach me at: samizaman987@gmail.com  
 
 ---
