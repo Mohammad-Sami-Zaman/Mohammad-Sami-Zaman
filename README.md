@@ -20,7 +20,7 @@
 
 > *“Code is like humor. When you have to explain it, it’s bad.”*  
 # 💫 About Me:
-# Hi there, I'm Mohammad Sami Zaman 👋  <br><br>💻 Passionate about writing clean, efficient, and impactful code.  <br>🚀 Exploring the depths of **systems programming, OS concepts, and low-level computing**.  <br>📚 Lifelong learner, always curious about how things work under the hood.  
+ <br><br>💻 Passionate about writing clean, efficient, and impactful code.  <br>🚀 Exploring the depths of **systems programming, OS concepts, and low-level computing**.  <br>📚 Lifelong learner, always curious about how things work under the hood.  
 
 
 
