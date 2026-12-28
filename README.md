@@ -1,32 +1,74 @@
-# Hi there, I'm Mohammad Sami Zaman👋  
+# Mohammad Sami Zaman
 
-💻 Passionate about writing clean, efficient, and impactful code.  
-🚀 Exploring the depths of **systems programming, OS concepts, and low-level computing**.  
-📚 Lifelong learner, always curious about how things work under the hood.  
+### Software Engineer | Python & Django Developer | Machine Learning
 
----
+I build full-stack web applications with Python and Django, from database design to deployment, and test them for correctness, performance and security. I am a Computer Science and Engineering graduate of BRAC University, based in Dhaka, Bangladesh.
 
-### ✨ What I Do  
-- 🔧 Build and experiment with **C, C++, and system-level projects**  
-- 🧩 Solve problems with a mix of **creativity and engineering discipline**  
-- 🌱 Currently diving deeper into **concurrency, IPC, and OS design**  
+**Open to freelance projects and entry-level software, web and backend roles.**
 
----
-
-### 📬 Let’s Connect    
-- 📧 Reach me at: samizaman987@gmail.com  
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=render&logoColor=white)](https://sami-portfolio-project.onrender.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohammad-sami-zaman/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/code/osialldrago/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samizaman987@gmail.com)
 
 ---
 
-> *“Code is like humor. When you have to explain it, it’s bad.”*  
-# 💫 About Me:
- <br><br>💻 Passionate about writing clean, efficient, and impactful code.  <br>🚀 Exploring the depths of **systems programming, OS concepts, and low-level computing**.  <br>📚 Lifelong learner, always curious about how things work under the hood.  
+## 🤝 What I Can Build for You
 
+| Service | What you get |
+|---|---|
+| **Web applications** | Django sites with user accounts, roles, dashboards and responsive pages |
+| **REST APIs** | Backends built with Django REST Framework |
+| **Testing & security checks** | Automated tests, load tests and dependency and code security scans |
+| **Machine learning** | Image classification and predictive models |
 
+---
 
+## 🚀 Featured Projects
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+| Project | What it does | Built with |
+|---|---|---|
+| [**E-Commerce Website**](https://e-commerce-main-zjq7.onrender.com/) | Online store with separate Admin, Seller and Customer roles | Django, SQLite, Bootstrap |
+| [**Job Portal**](https://jobportal-21mx.onrender.com/) | Connects recruiters and job seekers, with application tracking | Django, SQLite, Bootstrap |
+| [**Quiz Portal**](https://quiz-portal-kq6a.onrender.com/) | Quiz management with automated scoring and rankings | Django, SQLite, Bootstrap |
+| [**Calorie Counter**](https://calorycounter-v8gr.onrender.com/) | Health profiles, BMR calculation and calorie tracking | Django, PostgreSQL, Bootstrap |
+| [**ManageCash**](https://managecash-django.onrender.com/) | Income and expense tracking with full transaction history | Django, SQLite, Bootstrap |
+| [**ViT-B/16 Image Classification**](https://www.kaggle.com/code/osialldrago/vit-b16-kagglev2) | Deep learning with a Vision Transformer | Python, Kaggle |
 
+---
 
+## 💼 Experience
 
+**Web Developer Intern, Ananta Companies** · Sep 2026 – Dec 2026
+
+- Rebuilt the company website from scratch in Python and Django, covering frontend and backend
+- Ran automated, load and API testing with Selenium, pytest-django, Hypothesis, Locust and cURL
+- Improved application security using Bandit and pip-audit
+
+---
+
+## 🛠️ Technical Skills
+
+| Area | Skills |
+|---|---|
+| **Languages** | Python, C, JavaScript, HTML, CSS |
+| **Web & Backend** | Django, Django REST Framework, REST API design, Bootstrap |
+| **Databases** | PostgreSQL, MySQL, SQLite, MongoDB |
+| **Testing & Security** | Selenium, pytest-django, Hypothesis, Locust, Bandit, pip-audit |
+| **Machine Learning** | TensorFlow, Keras, OpenCV, scikit-learn, Vision Transformers |
+| **Tools** | Git, GitHub, Render, Vercel, Kaggle, MATLAB, OpenGL |
+
+---
+
+## 🎓 Education & Certification
+
+- **BSc in Computer Science and Engineering**, BRAC University (2026)
+- **National Skills Certificate, Level 4:** Web Application Development with Python, Government of Bangladesh (NSDA), 360 hours
+
+---
+
+## 📬 Have a Project in Mind?
+
+Tell me what you need, your timeline and your goals.
+
+📧 **[samizaman987@gmail.com](mailto:samizaman987@gmail.com)**
